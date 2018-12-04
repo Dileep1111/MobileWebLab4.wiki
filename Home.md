@@ -1,12 +1,13 @@
-	    #  MOBILE AND WEB - LAB 4
+#                           MOBILE AND WEB - LAB 4
 
 
- 							   ##  Student 1: Dileep Kumar
-##  							      Student ID: 16261222
-##  							      class ID: 8
-##  							      Student 2: Herbert Chepsoy
-##  							      Class ID:31
-## 							       Lab Id: 8
+
+###                                                           Student 1: Dileep Kumar
+###   							      Student ID: 16261222
+### 							      class ID: 8
+###   							      Student 2: Herbert Chepsoy
+###   							      Class ID:31
+### 						              Lab Id: 8
 
 
 
