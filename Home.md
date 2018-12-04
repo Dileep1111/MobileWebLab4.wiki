@@ -12,7 +12,11 @@
 
 
 GitHub Link: https://github.com/Dileep1111/MobileWebLab4
-YouTube Link:
+
+
+YouTube Link: https://youtu.be/jRnI5WKGcLo
+
+
 Lab Assignment:
 Create an android application having following features:
 1.Service: Use at least two hardware features like Location or Sensors or Media or Camera etc...
@@ -94,4 +98,3 @@ Functioning of Camera:
 Functioning of Location:
 
 ![fig13](https://github.com/Dileep1111/MobileWebLab4/blob/master/Screenshots/LocationSS.png?raw=true)
-
